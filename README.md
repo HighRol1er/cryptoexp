@@ -40,7 +40,7 @@
 <img width="502" height="193" alt="스크린샷 2026-01-22 오전 1 52 27" src="https://github.com/user-attachments/assets/22556ec5-56e8-4107-935d-13b0738ce5c4" />
 
 
-# 🛠️ 구현 기능 및 기술적 의사결정
+# 🛠️ 기술적 의사결정
 
 ## 실시간 데이터 수집
 
